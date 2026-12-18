@@ -32,8 +32,8 @@ export default function HomePage() {
     }
   };
 
-  // 3 Featured Projects
-  const featuredProjects = projects.filter((p) => p.featured).slice(0, 3);
+  // Featured Projects (all 6 projects in recommended CV & portfolio order)
+  const featuredProjects = projects.filter((p) => p.featured);
 
   // Categorized Skills for the Quick Snapshot Strip
   const skillCategories = [
@@ -44,12 +44,12 @@ export default function HomePage() {
     },
     {
       title: "Backend Development & APIs",
-      skills: ["Spring Boot", "Spring Security", "Spring JDBC", "Spring Data JPA", "FastAPI", "Pydantic", "JWT", "OAuth 2.0/OIDC", "WebSockets", "Java NIO"],
+      skills: ["Spring Boot", "Spring Security", "Spring JDBC", "Spring Data JPA", "FastAPI", "Pydantic", "REST APIs", "JWT", "OAuth 2.0/OIDC", "WebSockets", "Java NIO"],
       description: "REST API design, authentication, relational persistence, real-time sockets, and UDP discovery.",
     },
     {
       title: "Frontend & Mobile",
-      skills: ["React", "React 19", "React Native", "Redux Toolkit", "Tailwind CSS", "Material UI", "Vite", "Flutter", "Provider", "Streamlit"],
+      skills: ["React", "React 19", "React Native", "React Navigation", "Redux Toolkit", "HTML5", "CSS3", "Tailwind CSS", "Material UI", "Vite", "React Router", "Flutter", "Dart", "Provider", "Streamlit"],
       description: "Responsive web interfaces and cross-platform mobile applications.",
     },
     {
@@ -64,7 +64,7 @@ export default function HomePage() {
     },
     {
       title: "Testing & Engineering Practices",
-      skills: ["JUnit 5", "Mockito", "TestNG", "Pytest", "Vitest", "Playwright", "Testcontainers", "Jest", "OOP", "Agile Development"],
+      skills: ["JUnit 5", "Mockito", "TestNG", "Pytest", "Vitest", "Playwright", "Testcontainers", "Jest", "React Native Testing Library", "Unit & Integration Testing", "OOP", "Agile Development"],
       description: "Automated unit, integration, and end-to-end testing with maintainable engineering practices.",
     },
     {
@@ -170,7 +170,8 @@ export default function HomePage() {
               and mobile applications through collaborative and personal projects.
               Skilled in Java/Spring Boot, Python/FastAPI and React/TypeScript, with
               practical work in authentication, relational and NoSQL databases,
-              real-time features, automated testing and evidence-grounded AI systems.
+              real-time features, automated testing and evidence-grounded AI systems,
+              with an emphasis on maintainable code and reliable application behaviour.
             </motion.p>
 
             {/* 2 CTA Links + Status Tag */}
@@ -235,7 +236,7 @@ export default function HomePage() {
                   Backend, Full-Stack &amp; AI
                 </p>
                 <p className="font-sans text-sm text-muted-foreground leading-normal">
-                  Spring Boot, FastAPI, React Native, Flutter
+                  Spring Boot, FastAPI, React, React Native, Java NIO
                 </p>
               </div>
 
