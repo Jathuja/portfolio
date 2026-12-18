@@ -3,6 +3,22 @@ import { Interest } from "@/lib/types";
 export const interests: Interest[] = [
   {
     id: "01",
+    title: "Company Panel Coordinator – UTE CAT Flagship Fair",
+    category: "Leadership & Extracurricular",
+    description:
+      "Coordinated company-panel communication, stakeholder engagement and event arrangements for the faculty flagship career fair.",
+    details: "Leadership & Stakeholder Coordination",
+  },
+  {
+    id: "02",
+    title: "Languages",
+    category: "Communication",
+    description:
+      "Proficient across technical and collaborative environments in both English and Tamil.",
+    details: "English – Fluent · Tamil – Native",
+  },
+  {
+    id: "03",
     title: "Open Source Contribution",
     category: "Community & Collaboration",
     description:
@@ -10,11 +26,11 @@ export const interests: Interest[] = [
     details: "First open-source contribution to WSO2 API Manager documentation",
   },
   {
-    id: "02",
-    title: "Applied AI & LLM Exploration",
+    id: "04",
+    title: "Applied AI & Evidence-Grounded Systems",
     category: "Technology Exploration",
     description:
-      "Exploring practical applications of LLMs, RAG, and AI-assisted features through projects such as TravelHub.",
-    details: "Practical experimentation with LangChain and vector databases",
+      "Exploring practical applications of LLMs, RAG, temporal conflict resolution, and evidence-grounded retrieval through TravelHub and RecallGuard.",
+    details: "LangChain, ChromaDB, Groq, Ollama, and Qwen",
   },
 ];

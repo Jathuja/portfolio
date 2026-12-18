@@ -57,6 +57,9 @@ export function ContactChannels({
                 <p className="font-mono text-xs font-medium text-foreground select-all break-all">
                   {rawEmail}
                 </p>
+                <p className="font-mono text-[11px] text-muted-foreground select-all">
+                  +94 77 603 8385
+                </p>
                 <p className="font-sans text-[11px] text-muted-foreground">
                   Best for internship inquiries and professional communication.
                 </p>
@@ -183,6 +186,9 @@ export function ContactChannels({
             <div className="space-y-1">
               <p className="font-mono text-xs font-medium text-foreground select-all break-all">
                 {rawEmail}
+              </p>
+              <p className="font-mono text-xs text-muted-foreground select-all">
+                +94 77 603 8385
               </p>
               <p className="font-sans text-xs text-muted-foreground">
                 Best for internship inquiries and professional communication.

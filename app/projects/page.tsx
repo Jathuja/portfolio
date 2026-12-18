@@ -64,9 +64,9 @@ export default function ProjectsPage() {
               Projects
             </h1>
             <p className="text-muted-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              A selection of university, personal, and team software projects that demonstrate my
-              experience in full-stack development, mobile development, APIs, databases, and
-              AI-integrated applications.
+              A selection of personal, academic, and team software projects demonstrating experience
+              across backend microservices, REST APIs, full-stack web and mobile apps, UDP network
+              discovery, and evidence-grounded AI systems.
             </p>
           </div>
 

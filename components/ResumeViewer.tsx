@@ -70,10 +70,10 @@ export function ResumeViewer() {
             </span>
           </div>
           <p className="font-sans text-xs sm:text-sm font-medium text-foreground">
-            B.Sc. (Hons) in Information Technology
+            BSc (Hons) in Information Technology
           </p>
           <p className="font-mono text-[11px] text-muted-foreground">
-            Specializing in Software Engineering
+            University of Moratuwa · Ongoing
           </p>
         </div>
 
@@ -85,10 +85,10 @@ export function ResumeViewer() {
             </span>
           </div>
           <p className="font-sans text-xs sm:text-sm font-medium text-foreground">
-            Full-Stack / Software Engineer
+            Software Engineer Intern
           </p>
           <p className="font-mono text-[11px] text-muted-foreground">
-            Internship & Graduate Opportunities
+            Backend, Full-Stack &amp; Mobile Engineering
           </p>
         </div>
 
@@ -100,10 +100,10 @@ export function ResumeViewer() {
             </span>
           </div>
           <p className="font-sans text-xs sm:text-sm font-medium text-foreground">
-            TypeScript, Next.js, Node.js, Go
+            Java, Spring Boot, Python, FastAPI, React
           </p>
           <p className="font-mono text-[11px] text-muted-foreground">
-            PostgreSQL, Docker, REST & GraphQL
+            TypeScript, PostgreSQL, MongoDB, Docker
           </p>
         </div>
 
@@ -111,14 +111,14 @@ export function ResumeViewer() {
           <div className="flex items-center gap-2 text-accent">
             <Sparkles className="w-4 h-4" />
             <span className="font-mono text-[11px] uppercase tracking-wider font-semibold">
-              Verification
+              Certifications
             </span>
           </div>
           <p className="font-sans text-xs sm:text-sm font-medium text-foreground">
-            Verified Certifications & Honors
+            Verified Technical Credentials
           </p>
           <p className="font-mono text-[11px] text-muted-foreground">
-            AWS, freeCodeCamp, Hackathon finalist
+            AWS Educate, IBM/Coursera, Microsoft Learn
           </p>
         </div>
       </motion.div>
@@ -142,7 +142,7 @@ export function ResumeViewer() {
               </span>
             </div>
             <p className="font-mono text-[11px] text-muted-foreground mt-0.5">
-              Single-page developer resume &middot; Updated September 2026
+              Developer CV &middot; Updated December 2026
             </p>
           </div>
         </div>

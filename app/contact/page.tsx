@@ -5,7 +5,7 @@ import { ProfileImage } from "@/components/ProfileImage";
 import { siteConfig } from "@/lib/config";
 
 const description =
-  "Contact Jathuja Sithamparanathan — third-year Information Technology undergraduate seeking a Software Engineering Internship.";
+  "Contact Jathuja Sithamparanathan — Information Technology undergraduate at the University of Moratuwa seeking a Software Engineering Internship.";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -49,7 +49,7 @@ export default function ContactPage() {
                 Let&apos;s connect.
               </h1>
               <p className="text-muted-foreground text-lg sm:text-xl leading-relaxed">
-                I am currently looking for a Software Engineering Internship and would be happy to connect about internship opportunities, projects, or technical discussions.
+                I am an Information Technology undergraduate at the University of Moratuwa seeking a Software Engineering Internship and would be happy to connect about internship opportunities, projects, or technical discussions.
               </p>
 
               <ContactChannels variant="hero" className="pt-2" />

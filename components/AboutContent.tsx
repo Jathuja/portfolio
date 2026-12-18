@@ -75,7 +75,7 @@ export function AboutContent() {
               About Me
             </h1>
             <p className="mt-6 text-base sm:text-lg text-muted-foreground max-w-2xl leading-relaxed">
-              Third-year Information Technology undergraduate at the University of Moratuwa, interested in software engineering and full-stack development.
+              Information Technology undergraduate at the University of Moratuwa with hands-on experience building backend services, REST APIs, full-stack web and mobile applications, and evidence-grounded AI systems.
             </p>
           </div>
 
@@ -91,11 +91,11 @@ export function AboutContent() {
             <div className="space-y-2.5 font-mono text-xs">
               <div className="flex items-start justify-between gap-2 text-muted-foreground">
                 <span className="uppercase text-[11px]">Role:</span>
-                <span className="text-foreground text-right">Software Engineering Internship</span>
+                <span className="text-foreground text-right">Software Engineer Intern</span>
               </div>
               <div className="flex items-start justify-between gap-2 text-muted-foreground">
-                <span className="uppercase text-[11px]">Timeline:</span>
-                <span className="text-foreground text-right">Open Immediately</span>
+                <span className="uppercase text-[11px]">Languages:</span>
+                <span className="text-foreground text-right">English (Fluent) · Tamil (Native)</span>
               </div>
               <div className="flex items-start justify-between gap-2 text-muted-foreground">
                 <span className="uppercase text-[11px]">Location:</span>
@@ -148,7 +148,7 @@ export function AboutContent() {
                 Candidate Profile
               </span>
               <p className="font-display text-xl sm:text-2xl font-normal text-foreground leading-snug">
-                Undergraduate seeking Software Engineering Internship
+                IT Undergraduate &amp; Software Engineer Intern
               </p>
             </div>
 
@@ -159,15 +159,15 @@ export function AboutContent() {
               <ul className="space-y-2.5 font-mono text-xs text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <span className="text-accent font-bold">01.</span>
-                  <span>Full-Stack Web & API Development</span>
+                  <span>Backend Services &amp; REST APIs</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-accent font-bold">02.</span>
-                  <span>Cross-Platform Mobile Apps</span>
+                  <span>Full-Stack Web &amp; Mobile Apps</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-accent font-bold">03.</span>
-                  <span>Database Design & Applied AI</span>
+                  <span>Automated Testing &amp; Applied AI</span>
                 </li>
               </ul>
             </div>
@@ -176,10 +176,10 @@ export function AboutContent() {
           {/* Right Column: Narrative */}
           <div className="lg:col-span-8 space-y-6 text-foreground/90 text-base sm:text-lg leading-relaxed">
             <p>
-              I am a third-year Information Technology undergraduate at the University of Moratuwa with an interest in software engineering and full-stack development. Through university, personal, and team projects, I have gained practical experience building web applications, REST APIs, databases, mobile applications, and AI-integrated features.
+              I am an Information Technology undergraduate at the University of Moratuwa with hands-on experience building backend services, REST APIs, full-stack web and mobile applications through collaborative and personal projects. Skilled in Java/Spring Boot, Python/FastAPI and React/TypeScript, I work across authentication, relational and NoSQL databases, real-time features and automated testing.
             </p>
             <p>
-              I enjoy learning new technologies, solving practical problems, and working collaboratively on software projects. I am currently looking for a Software Engineering Internship where I can apply my skills, gain industry experience, and continue learning from experienced developers.
+              I have developed software across parcel delivery microservices (Zentro), travel booking and management (TravelHub), cross-platform productivity (PlanNex), evidence-grounded AI memory systems (RecallGuard), Java NIO LAN discovery (MoraNET), and React Native sports discovery (Scoreline), with an emphasis on maintainable code and reliable application behaviour.
             </p>
           </div>
         </div>
@@ -373,10 +373,10 @@ export function AboutContent() {
 
         <div>
           <h2 className="font-display text-3xl sm:text-4xl font-normal tracking-tight text-foreground">
-            Activities & Technical Interests
+            Leadership, Languages &amp; Activities
           </h2>
           <p className="mt-2 text-muted-foreground text-sm sm:text-base max-w-2xl">
-            Open-source contribution and practical technology exploration beyond core coursework.
+            Extracurricular leadership, spoken languages, open-source contribution, and applied AI exploration.
           </p>
         </div>
 

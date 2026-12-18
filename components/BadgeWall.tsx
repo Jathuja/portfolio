@@ -76,16 +76,22 @@ export function BadgeWall({ certifications }: BadgeWallProps) {
                 </span>
               </div>
 
-              <a
-                href={cert.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Verify ${cert.name} credential`}
-                className="inline-flex items-center gap-1.5 text-accent group-hover:text-accent font-medium tracking-wide uppercase text-[11px] hover:underline focus:outline-none focus-visible:underline transition-all"
-              >
-                <span>Verify Credential</span>
-                <ExternalLink className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
+              {cert.url && cert.url !== "#" ? (
+                <a
+                  href={cert.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Verify ${cert.name} credential`}
+                  className="inline-flex items-center gap-1.5 text-accent group-hover:text-accent font-medium tracking-wide uppercase text-[11px] hover:underline focus:outline-none focus-visible:underline transition-all"
+                >
+                  <span>Verify Credential</span>
+                  <ExternalLink className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+              ) : (
+                <span className="text-muted-foreground font-medium tracking-wide uppercase text-[11px]">
+                  Completed
+                </span>
+              )}
             </div>
 
             {/* Subtle corner accent indicator on hover */}

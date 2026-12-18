@@ -38,39 +38,39 @@ export default function HomePage() {
   // Categorized Skills for the Quick Snapshot Strip
   const skillCategories = [
     {
-      title: "Languages",
-      skills: ["Java", "Python", "TypeScript", "JavaScript", "Dart", "C", "C++", "PHP"],
-      description: "Core programming languages for application and systems development.",
+      title: "Programming Languages",
+      skills: ["Python", "Java", "TypeScript", "JavaScript", "SQL", "Dart", "C/C++", "PHP"],
+      description: "Core programming languages for backend, full-stack, mobile, and systems development.",
     },
     {
-      title: "Frontend",
-      skills: ["React", "Angular", "Tailwind CSS", "HTML5", "CSS3", "PrimeNG", "RxJS"],
-      description: "Modern component-driven web interfaces and responsive styling.",
+      title: "Backend Development & APIs",
+      skills: ["Spring Boot", "Spring Security", "Spring JDBC", "Spring Data JPA", "FastAPI", "Pydantic", "JWT", "OAuth 2.0/OIDC", "WebSockets", "Java NIO"],
+      description: "REST API design, authentication, relational persistence, real-time sockets, and UDP discovery.",
     },
     {
-      title: "Backend",
-      skills: ["Spring Boot", "FastAPI", "Node.js", "Express.js", "REST APIs", "WebSockets"],
-      description: "Robust backend services, RESTful APIs, and real-time communication.",
-    },
-    {
-      title: "Mobile",
-      skills: ["Flutter", "Dart", "Provider", "Secure Local Storage"],
-      description: "Cross-platform mobile applications for iOS and Android.",
+      title: "Frontend & Mobile",
+      skills: ["React", "React 19", "React Native", "Redux Toolkit", "Tailwind CSS", "Material UI", "Vite", "Flutter", "Provider", "Streamlit"],
+      description: "Responsive web interfaces and cross-platform mobile applications.",
     },
     {
       title: "Databases & Storage",
-      skills: ["PostgreSQL", "MySQL", "MS SQL Server", "MongoDB", "ChromaDB", "Supabase"],
-      description: "Relational databases, document stores, and vector embeddings.",
+      skills: ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "MS SQL Server", "Supabase", "ChromaDB"],
+      description: "Relational schemas, NoSQL document stores, SQLite, cloud storage, and vector databases.",
     },
     {
-      title: "AI",
-      skills: ["LangChain", "RAG", "LLM Integration", "Vector Databases"],
-      description: "Applied AI, retrieval pipelines, and LLM integrations.",
+      title: "Architecture, DevOps & Tools",
+      skills: ["Microservices", "Spring Cloud Gateway", "Keycloak", "Apache Kafka", "gRPC", "Docker", "Docker Compose", "Nginx", "Maven", "Flyway", "Git", "GitHub Actions", "Postman", "Android Studio"],
+      description: "Distributed services, containerisation, database migrations, and CI workflows.",
     },
     {
-      title: "Tools",
-      skills: ["Git", "GitHub", "Postman", "Android Studio", "VS Code", "Agile Methodology"],
-      description: "Version control, developer tools, API testing, and agile workflows.",
+      title: "Testing & Engineering Practices",
+      skills: ["JUnit 5", "Mockito", "TestNG", "Pytest", "Vitest", "Playwright", "Testcontainers", "Jest", "OOP", "Agile Development"],
+      description: "Automated unit, integration, and end-to-end testing with maintainable engineering practices.",
+    },
+    {
+      title: "AI & LLM Technologies",
+      skills: ["LangChain", "RAG", "Intent Detection", "Vector Retrieval", "Groq", "Ollama", "Qwen"],
+      description: "Evidence-grounded retrieval pipelines, intent routing, and local/hosted LLM integration.",
     },
   ];
 
@@ -157,18 +157,20 @@ export default function HomePage() {
               variants={itemVariants}
               className="font-display text-xl font-light italic leading-snug text-foreground/90 md:text-2xl"
             >
-              Seeking a Software Engineering Internship.
+              IT Undergraduate &amp; Software Engineer Intern — Java, Spring Boot, React, Python, FastAPI.
             </motion.p>
 
-            {/* 2-Sentence Short Intro */}
+            {/* Professional Summary */}
             <motion.p
               variants={itemVariants}
               className="font-sans text-sm sm:text-base leading-relaxed text-muted-foreground md:text-base"
             >
-              Third-year Information Technology undergraduate at the University of
-              Moratuwa, interested in software engineering and full-stack development.
-              I enjoy building practical web applications, APIs, and software
-              projects while continuously learning new technologies.
+              Information Technology undergraduate at the University of Moratuwa with
+              hands-on experience building backend services, REST APIs, full-stack web
+              and mobile applications through collaborative and personal projects.
+              Skilled in Java/Spring Boot, Python/FastAPI and React/TypeScript, with
+              practical work in authentication, relational and NoSQL databases,
+              real-time features, automated testing and evidence-grounded AI systems.
             </motion.p>
 
             {/* 2 CTA Links + Status Tag */}
@@ -209,14 +211,14 @@ export default function HomePage() {
                     01 // ACADEMICS
                   </span>
                   <span className="font-mono text-sm font-semibold text-accent">
-                    CGPA 3.30
+                    Ongoing
                   </span>
                 </div>
                 <p className="font-display text-lg font-normal text-foreground leading-snug">
                   University of Moratuwa
                 </p>
                 <p className="font-sans text-sm text-muted-foreground leading-normal">
-                  3rd-Year BSc (Hons) Information Technology
+                  BSc (Hons) in Information Technology
                 </p>
               </div>
 
@@ -226,14 +228,14 @@ export default function HomePage() {
                     02 // BUILDS
                   </span>
                   <span className="font-mono text-sm font-semibold text-accent">
-                    3 Projects
+                    6 Projects
                   </span>
                 </div>
                 <p className="font-display text-lg font-normal text-foreground leading-snug">
-                  Web, Mobile & AI
+                  Backend, Full-Stack &amp; AI
                 </p>
                 <p className="font-sans text-sm text-muted-foreground leading-normal">
-                  Spring Boot, React, FastAPI, Flutter
+                  Spring Boot, FastAPI, React Native, Flutter
                 </p>
               </div>
 
@@ -279,7 +281,7 @@ export default function HomePage() {
                     Education
                   </span>
                   <div className="text-right font-medium text-foreground">
-                    <div>BSc (Hons) Information Technology</div>
+                    <div>BSc (Hons) in Information Technology</div>
                     <div className="text-muted-foreground font-normal">University of Moratuwa</div>
                   </div>
                 </div>
@@ -288,7 +290,7 @@ export default function HomePage() {
                     Primary Focus
                   </span>
                   <span className="text-right font-medium text-foreground">
-                    Software Engineering / Full-Stack Development
+                    Backend Services, REST APIs &amp; Full-Stack
                   </span>
                 </div>
                 <div className="flex items-center justify-between hairline-b pb-2.5 gap-4">
@@ -296,15 +298,15 @@ export default function HomePage() {
                     Core Stack
                   </span>
                   <span className="text-right font-medium text-accent">
-                    Java / Spring Boot / React / TypeScript / PostgreSQL
+                    Java / Spring Boot / Python / FastAPI / React
                   </span>
                 </div>
                 <div className="flex items-center justify-between hairline-b pb-2.5 gap-4">
                   <span className="uppercase text-muted-foreground shrink-0">
-                    Mobile
+                    Mobile &amp; Systems
                   </span>
                   <span className="text-right font-medium text-foreground">
-                    Flutter / Dart
+                    React Native / Flutter / Java NIO
                   </span>
                 </div>
                 <div className="flex items-center justify-between gap-4">

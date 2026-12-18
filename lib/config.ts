@@ -23,19 +23,20 @@ const FORMSPREE_ID =
 
 export const siteConfig: SiteConfig = {
   name: "Jathuja Sithamparanathan",
-  title: "Software Engineering Intern",
-  tagline: "Third-year Information Technology undergraduate seeking a Software Engineering Internship.",
+  title: "Software Engineer Intern",
+  tagline:
+    "IT Undergraduate & Software Engineer Intern building backend services, REST APIs, full-stack web and mobile apps, and evidence-grounded AI systems.",
   shortBio:
-    "Third-year Information Technology undergraduate at the University of Moratuwa, interested in software engineering and full-stack development. I enjoy building practical web applications, APIs, and software projects while continuously learning new technologies.",
+    "Information Technology undergraduate at the University of Moratuwa with hands-on experience building backend services, REST APIs, full-stack web and mobile applications through collaborative and personal projects. Skilled in Java/Spring Boot, Python/FastAPI and React/TypeScript, with practical work in authentication, relational and NoSQL databases, real-time features and automated testing.",
   description:
-    "Portfolio of Jathuja Sithamparanathan, a third-year Information Technology undergraduate at the University of Moratuwa seeking a Software Engineering Internship.",
+    "Portfolio of Jathuja Sithamparanathan, an Information Technology undergraduate at the University of Moratuwa building backend services, REST APIs, full-stack web and mobile applications, and AI systems.",
   url: SITE_URL,
   ogImage: `${SITE_URL}/og`,
   mediumUsername: MEDIUM_USERNAME,
   links: {
     github: "https://github.com/Jathuja",
     linkedin: "https://www.linkedin.com/in/jathuja-sithamparanathan-508953301/",
-    medium: "https://medium.com",
+    medium: "https://medium.com/@jathuja004",
     email: "mailto:jathuja004@gmail.com",
   },
   contact: {
